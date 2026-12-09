@@ -1,0 +1,10 @@
+build/
+DerivedData/
+*.ipa
+*.ipa.idsig
+*.xcodeproj/
+*.xcworkspace/
+Info.plist
+Resources/game/
+.DS_Store
+Thumbs.db
